@@ -1,0 +1,26 @@
+{
+    "GSC": {
+        "name": "Global Standard Credit",
+        "value": 1
+    },
+    "NDC": {
+        "name": "New Draconic Credit",
+        "value": 7
+    },
+    "RAS": {
+        "name": "Royal Astel",
+        "value": 35
+    },
+    "NSC": {
+        "name": "Northern Stellar Coin",
+        "value": 15
+    },
+    "EGC": {
+        "name": "Erebus Global Credit",
+        "value": 1.5
+    },
+    "HSG": {
+        "name": "Helion Silver Gram",
+        "value": 145
+    }
+}
